@@ -1,0 +1,32 @@
+modules:
+  jira:issuePanel:
+    - key: fieldboard-panel
+      resource: panel
+      resolver:
+        function: resolver
+      title: FieldBoard Survey Insights
+      icon: https://developer.atlassian.com/platform/forge/images/icons/panel-icon.svg
+  confluence:macro:
+    - key: fieldboard-report
+      function: resolver
+      title: FieldBoard Findings Report
+      description: Data-quality audit, item statistics and Spearman correlations for a field-survey dataset.
+  function:
+    - key: resolver
+      handler: index.handler
+resources:
+  - key: panel
+    path: static/panel
+app:
+  # Placeholder until `forge create` assigns the real app ID in the
+  # Atlassian Developer Console; replace before `forge deploy`.
+  id: ari:cloud:ecosystem::app/00000000-0000-4000-8000-000000000000
+  runtime:
+    name: nodejs22.x
+permissions:
+  scopes:
+    - read:jira-work
+    - write:jira-work
+    - read:confluence-content.all
+    - write:confluence-content
+    - storage:app

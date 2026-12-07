@@ -1,0 +1,1 @@
+{"dependencies":{"@forge/api":"^5.0.0","@forge/resolver":"^1.6.0"},"description":"FieldBoard — survey intelligence for field-research teams, as an Atlassian Forge app for Jira and Confluence.","main":"src/index.js","name":"fieldboard-forge","private":true,"scripts":{"test":"node --test test/"},"version":"1.0.0"}

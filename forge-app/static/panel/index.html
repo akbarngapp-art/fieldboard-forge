@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<title>FieldBoard Survey Insights</title>
+<style>
+  body { font-family: -apple-system, "Segoe UI", Roboto, sans-serif; margin: 12px; color: #172b4d; }
+  h3 { margin: 0 0 8px; }
+  table { border-collapse: collapse; width: 100%; font-size: 13px; }
+  th, td { border: 1px solid #dfe1e6; padding: 4px 8px; text-align: left; }
+  th { background: #f4f5f7; }
+  .flag { color: #ae2e24; }
+  .ok { color: #216e4e; }
+  button { background: #0052cc; color: #fff; border: 0; border-radius: 3px; padding: 6px 12px; cursor: pointer; }
+  textarea { width: 100%; min-height: 90px; font-family: monospace; font-size: 12px; }
+</style>
+</head>
+<body>
+  <h3>FieldBoard — survey insights for this issue</h3>
+  <p>Paste survey CSV (first row = headers), then run the audit. In Jira this panel
+     calls the Forge resolver; opened standalone it analyses the bundled sample locally.</p>
+  <textarea id="csv"></textarea>
+  <p><button id="run">Analyse survey</button></p>
+  <div id="out"></div>
+  <script src="core-browser.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
