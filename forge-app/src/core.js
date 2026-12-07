@@ -7,8 +7,7 @@
  *  - the standalone browser demo (demo/index.html).
  *
  * It analyses small field-survey datasets (census-style, tens of
- * respondents) the way an agricultural-extension researcher actually
- * works: data-quality audit first, descriptive statistics second,
+ * respondents) the way a field researcher actually works: data-quality audit first, descriptive statistics second,
  * Spearman rank correlations between candidate factors and an outcome
  * variable third, then a written findings report and follow-up tasks.
  */
@@ -143,7 +142,7 @@
    *   idColumn: 'respondent_id',
    *   measureColumns: [all numeric questionnaire columns],
    *   factorColumns: [candidate explanatory variables],
-   *   outcomeColumn: 'interest_score'
+   *   outcomeColumn: 'satisfaction_score'
    * }
    */
   function analyzeSurvey(records, config) {

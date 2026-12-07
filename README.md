@@ -1,7 +1,7 @@
 # FieldBoard — Survey Intelligence for Field-Research Teams
 
-A Forge app for **Jira** and **Confluence** that gives field-research and
-agricultural-extension teams the context to act on survey data with
+A Forge app for **Jira** and **Confluence** that gives field-survey and
+data-collection teams the context to act on survey data with
 confidence: a data-quality audit, descriptive statistics, and Spearman
 rank correlations, computed where the team already works — plus a
 findings report for Confluence and follow-up tasks in Jira.
@@ -10,8 +10,9 @@ Built for **Atlassian Codegeist 2026 — Apps for Specialized Industries**.
 
 ## Why
 
-Small field teams (NGOs, university researchers, extension services)
-collect census-style survey data on paper or in spreadsheets, then spend
+Small field teams (NGOs, research institutes, enumerator and census
+teams, university researchers) collect survey data on paper or in
+spreadsheets, then spend
 days cleaning it and computing statistics by hand before anyone can act.
 FieldBoard moves that whole first pass into Jira and Confluence:
 
@@ -20,8 +21,8 @@ FieldBoard moves that whole first pass into Jira and Confluence:
    analysis.
 2. **Rank what matters.** Spearman rank correlation (the standard tool
    for Likert-scale survey data) ranks which factors actually move
-   together with the outcome the team cares about, e.g. farmers'
-   interest in growing a crop.
+   together with the outcome the team cares about, e.g. household
+   satisfaction with a community programme.
 3. **End in action.** The findings become a Confluence report and a set
    of Jira follow-up tasks (verify flagged respondents, review findings)
    — not another forgotten spreadsheet.
@@ -38,8 +39,8 @@ FieldBoard moves that whole first pass into Jira and Confluence:
 - `forge-app/test/core.test.js` — `node --test` suite (5 tests).
 - `demo/index.html` — standalone live demo running the exact core engine
   in the browser on synthetic sample data. Open via any static host.
-- `sample-data/` — a synthetic 20-respondent patchouli-farming survey
-  (structure modelled on a real extension questionnaire; **no real
+- `sample-data/` — a synthetic 20-respondent community survey
+  (structure modelled on a typical field questionnaire; **no real
   respondent data**).
 
 ## Run the tests

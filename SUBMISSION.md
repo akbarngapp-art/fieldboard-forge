@@ -1,5 +1,7 @@
 # FieldBoard — Codegeist 2026 submission package
 
+Reframe note (2026-12-08): at the user's direction, all domain-specific framing was removed — the project is now presented generically (field-survey / enumerator / data-collection teams). No field of study is stated anywhere in the project text; factual fields were left truthful and unchanged.
+
 Status (updated 2026-12-08 01:47 WITA): **Project created and published on Devpost; formal submission attempted twice and blocked by exactly one missing deliverable — the required demo video.**
 
 - Devpost project: **FieldBoard — Survey Intelligence for Field Teams**, ID 1584616, slug `fieldboard-survey-intelligence-for-field-teams`, https://devpost.com/software/fieldboard-survey-intelligence-for-field-teams — state **published**, Codegeist entry submission_id 1339969, `submitted_at` still **null** (not yet "Submitted").
@@ -23,7 +25,7 @@ Status (updated 2026-12-08 01:47 WITA): **Project created and published on Devpo
 
 ### Inspiration
 
-I am an agricultural-extension student at Universitas Halu Oleo in Indonesia, researching what makes patchouli farmers in West Muna keep — or abandon — their crop. The method is a census: roughly ten remaining farmers, a Likert-scale questionnaire, and Spearman rank correlation to find which factors move together with farmers' interest. Doing that first analysis pass by hand, in spreadsheets, for every small field team I have seen — mine, NGO enumerators, extension workers — takes days, and data-entry mistakes quietly survive into the conclusions. FieldBoard is the tool I wished existed: the audit and the first statistics happen inside Jira and Confluence, where the team's work already lives.
+I am a student and software builder at Universitas Halu Oleo in Indonesia. I build tools for field data collection — including FieldTally, a fieldwork survey companion — and I keep running into the same bottleneck: small field teams (NGO enumerators, research assistants, census and monitoring teams) collect Likert-scale survey data on paper or in spreadsheets, then lose days doing the first analysis pass by hand while data-entry mistakes quietly survive into the conclusions. FieldBoard is the tool I wished existed for them: the audit and the first statistics happen inside Jira and Confluence, where the team's work already lives.
 
 ### What it does
 
@@ -87,7 +89,7 @@ FieldBoard is built on Atlassian's Forge platform (manifest.yml, Forge resolver 
 
 ### 29397 — Why this track (full text)
 
-Agriculture and field research are specialized industries with specialized statistics: census-sized samples, Likert-scale instruments, and rank-based methods like Spearman correlation. The author works in exactly this field — agricultural extension studies at Universitas Halu Oleo, including a census of patchouli farmers in West Muna, Indonesia — so the app encodes real insider workflow (audit first, rank factors, turn findings into assigned follow-ups) rather than a generic dashboard. Apps for Specialized Industries is the honest home for it.
+Field research and survey operations are specialized industries with specialized statistics: small or census-sized samples, Likert-scale instruments, and rank-based methods like Spearman correlation. The author builds software for exactly these teams — including FieldTally, a fieldwork survey companion developed at Universitas Halu Oleo — so the app encodes real insider workflow (audit first, rank factors, turn findings into assigned follow-ups) rather than a generic dashboard. Apps for Specialized Industries is the honest home for it.
 
 ### 29447 — Forge experience (full text)
 
@@ -100,7 +102,7 @@ What worked well: the manifest-plus-resolver model is genuinely productive — o
 
 ## Demo video script (≤ 3 minutes)
 
-- **0:00–0:20 — Problem.** "I'm Akbar, an agricultural-extension student in Indonesia. My census of patchouli farmers produces Likert-scale survey data — and like every small field team, I lost days cleaning spreadsheets before I could learn anything from them."
+- **0:00–0:20 — Problem.** "I'm Akbar, a student and software builder in Indonesia. The field teams I build tools for produce Likert-scale survey data — and like every small team, they lose days cleaning spreadsheets before they can learn anything from it."
 - **0:20–0:45 — What FieldBoard is.** Show manifest + Jira panel mock: "FieldBoard is a Forge app for Jira and Confluence. Same engine, two surfaces: an issue panel for the analysis, a Confluence macro for the report."
 - **0:45–1:45 — Live demo.** Open the demo page, run the analysis on the sample CSV. Point at: R07 flagged incomplete, R11 flagged straight-lining; the Spearman table ranking knowledge and price at the top; scroll the generated report; show the follow-up task list.
 - **1:45–2:20 — Under the hood.** Show the test run (`node --test`, 5 passing, including the tie-handling check), and `createFollowUpIssues` in the resolver — "in Jira, those tasks become real issues."

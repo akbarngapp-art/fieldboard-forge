@@ -31,24 +31,24 @@ test('spearman handles ties with average ranks', () => {
 });
 
 test('sample dataset: audit flags R07 incomplete and R11 straight-lining', () => {
-  const csv = fs.readFileSync(path.join(__dirname, '..', '..', 'sample-data', 'patchouli-survey-SYNTHETIC.csv'), 'utf8');
+  const csv = fs.readFileSync(path.join(__dirname, '..', '..', 'sample-data', 'field-survey-SYNTHETIC.csv'), 'utf8');
   const { records } = core.parseCSV(csv);
-  const measures = ['land_score', 'experience_years', 'price_score', 'extension_contact', 'capital_access', 'labor_availability', 'knowledge_score', 'interest_score'];
+  const measures = ['access_score', 'experience_years', 'cost_score', 'outreach_contact', 'resource_access', 'support_availability', 'knowledge_score', 'satisfaction_score'];
   const a = core.analyzeSurvey(records, {
     idColumn: 'respondent_id',
     measureColumns: measures,
     factorColumns: measures.slice(0, -1),
-    outcomeColumn: 'interest_score'
+    outcomeColumn: 'satisfaction_score'
   });
   assert.strictEqual(a.respondentCount, 20);
   const r07 = a.quality.find(q => q.id === 'R07');
   const r11 = a.quality.find(q => q.id === 'R11');
   assert.ok(r07.flags.some(f => f.startsWith('incomplete')), JSON.stringify(r07));
   assert.ok(r11.flags.some(f => f.includes('straight-lining')), JSON.stringify(r11));
-  // price and capital were the planted drivers: both must outrank noise factors on |rho|
+  // cost and resources were the planted drivers: both must outrank noise factors on |rho|
   const rho = Object.fromEntries(a.correlations.map(c => [c.factor, c.rho]));
-  assert.ok(Math.abs(rho.price_score) > 0.4, 'price rho ' + rho.price_score);
-  const report = core.buildReport(a, { title: 'Test report', outcomeLabel: 'interest_score' });
+  assert.ok(Math.abs(rho.cost_score) > 0.4, 'price rho ' + rho.cost_score);
+  const report = core.buildReport(a, { title: 'Test report', outcomeLabel: 'satisfaction_score' });
   assert.ok(report.includes('## Data quality audit'));
   assert.ok(report.includes('## Key findings'));
   const tasks = core.planFollowUps(a);
