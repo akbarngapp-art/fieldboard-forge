@@ -1,7 +1,14 @@
 # FieldBoard — Codegeist 2026 submission package
 
-Status: prepared for submission on Devpost (hackathon `codegeist2026`).
-Deadline: 22 Dec 2026, 12:00 PT = **23 Dec 2026, 04:00 WITA**.
+Status (updated 2026-12-08 01:47 WITA): **Project created and published on Devpost; formal submission attempted twice and blocked by exactly one missing deliverable — the required demo video.**
+
+- Devpost project: **FieldBoard — Survey Intelligence for Field Teams**, ID 1584616, slug `fieldboard-survey-intelligence-for-field-teams`, https://devpost.com/software/fieldboard-survey-intelligence-for-field-teams — state **published**, Codegeist entry submission_id 1339969, `submitted_at` still **null** (not yet "Submitted").
+- All 19 required custom answers were prepared from real data and sent with `submit_project` (twice; both returned a generic MCP JSON-RPC error and did not go through). The only unmet deliverable in `get_submission_requirements` is `video_required: true` with `video_url: null` on the project — every other requirement is satisfied.
+- **To finish (user, ~5 minutes):**
+  1. Upload `demo-video/fieldboard-demo.mp4` (2:00, ready-made from the real demo + test run) to YouTube as **public**, or record your own using the script at the bottom of this file.
+  2. Tell Muse the YouTube URL — the submit call is already prepared (`/tmp/cg-submit.json` pattern: same 19 answers + `video_url`); one re-run should flip the entry to "Submitted".
+  3. Optional but needed for full judging eligibility: create your Atlassian developer account, run `forge create` in `forge-app/`, and replace the installation-link/App-ID answers with the real distribution link and app ID before the deadline.
+- Deadline: 22 Dec 2026, 12:00 PT = **23 Dec 2026, 04:00 WITA**.
 
 ## Project fields (Devpost)
 

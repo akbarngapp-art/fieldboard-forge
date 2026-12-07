@@ -1,0 +1,17 @@
+file 's1.png'
+duration 10
+file 's2.png'
+duration 14
+file 's3.png'
+duration 14
+file 'demo1.png'
+duration 16
+file 'demo2.png'
+duration 16
+file 'demo3.png'
+duration 14
+file 's5.png'
+duration 12
+file 's6.png'
+duration 12
+file 's6.png'
